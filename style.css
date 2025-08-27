@@ -1,0 +1,98 @@
+body {
+  display: flex;
+  margin: 50px auto;
+  flex-direction: column;
+  align-items: center;
+  gap: 30px;
+}
+
+header {
+  display: flex;
+  flex-direction: row;
+  gap: 40px;
+}
+
+#inputText {
+  display: flex;
+  width: 280px;
+  height: 25px;
+  padding: 5px;
+  font-size: 18px;
+  border: solid rgb(240, 240, 240);
+  border-radius: 5px;
+  box-shadow: 0px 5px 5px rgb(203, 203, 203);
+}
+
+#inputText:active {
+  outline: none;
+}
+
+#inputText:focus {
+  outline: none;
+  box-shadow: 0px 5px 5px rgb(168, 168, 168);
+  transition: 0.3s ease-in-out;
+}
+
+#addText {
+  display: flex;
+  align-items: center;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0px 5px 5px rgb(203, 203, 203);
+  cursor: pointer;
+  font-size: 15px;
+}
+
+#addText:hover {
+  box-shadow: 0px 5px 5px rgb(168, 168, 168);
+  transition: 0.3s ease-in-out;
+}
+
+#addText:active {
+  box-shadow: 0px 5px 5px rgb(212, 212, 212);
+}
+
+#task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin: 0px;
+  padding: 0px;
+}
+
+#li-box {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  width: 350px;
+  border: solid rgb(240, 240, 240);
+  box-shadow: 0px 5px 5px rgb(203, 203, 203);
+  border-radius: 5px;
+  padding: 10px 10px;
+  font-size: 20px;
+}
+
+#btn-close {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0px 5px 5px rgb(203, 203, 203);
+  cursor: pointer;
+  height: 30px;
+  width: 30px;
+}
+
+#btn-close:hover {
+  box-shadow: 0px 5px 5px rgb(173, 173, 173);
+  transition: 0.3s ease-in-out;
+}
+
+#btn-close:active {
+  box-shadow: 0px 5px 5px rgb(168, 168, 168);
+  transition: 0.3s ease-in-out;
+}
